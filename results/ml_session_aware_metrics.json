@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "generated_from_original_project": true,
+  "source_file": "data/ml/models_nodes6_20260604_presence_calibrated/metrics.json",
+  "source_sha256": "3bad2af5f688d07b8f2042ed81fb87164ee534cb1be61917e28fbd40f337cf36",
+  "selected_model_split": "session_aware_split",
+  "evaluation": {
+    "presence_session_leakage": false,
+    "location_session_leakage": false,
+    "location_evaluation_valid": true,
+    "location_evaluation_mode": "class_covered_session_aware"
+  },
+  "presence": {
+    "accuracy": 0.9888038548752834,
+    "precision": 0.9828336003662165,
+    "recall": 0.9990693345742205,
+    "f1": 0.9908849659628476,
+    "false_occupied_rate": 0.02719361856417694,
+    "false_empty_rate": 0.0009306654257794323
+  },
+  "location": {
+    "exact_cell_accuracy": 0.663031129288798,
+    "adjacent_cell_accuracy": 0.718700295387412,
+    "macro_f1": 0.6217210306573684,
+    "weighted_f1": 0.6289015693318163,
+    "mean_manhattan_cell_error": 0.7909566007725517,
+    "median_manhattan_cell_error": 0.0
+  },
+  "random_window_context": {
+    "location_exact_cell_accuracy": 0.9946511627906977,
+    "presence_session_leakage_detected": true,
+    "location_session_leakage_detected": true,
+    "selected_for_headline_reporting": false
+  },
+  "dataset_evidence": {
+    "source_file": "data/ml/ml_dataset_nodes6_20260604_presence_calibrated_summary.json",
+    "source_sha256": "9fa7769f25d5cb71edcf4ee54226de128d2b801f842fe3d5442adb2cbf2b7596",
+    "rows": 16293,
+    "feature_count": 355,
+    "window_seconds": 2.0,
+    "window_step_seconds": 0.5
+  },
+  "training_evidence": {
+    "source_file": "data/ml/models_nodes6_20260604_presence_calibrated/training_summary.json",
+    "source_sha256": "d43049ca589b55abb96ef73c5564129e4b1a160c869fb9c8ce4d66c4b670f03a",
+    "model": "random_forest",
+    "random_seed": 42
+  },
+  "dataset_audit_evidence": {
+    "source_file": "data/ml/audit/dataset_audit_summary.json",
+    "source_sha256": "31780f192f461d0d8675bc8986c1b82c2a76f240a2e45e2b4d203b5609cdbbe0",
+    "session_count": 32,
+    "ok_session_count": 29,
+    "suspicious_session_count": 3
+  }
+}

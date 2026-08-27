@@ -1,0 +1,18 @@
+session_id,clean_csv,label,cell,row,col,split,notes,quality_status
+synthetic_empty,synthetic/empty.csv,EMPTY,,,,auto,synthetic test fixture,OK
+synthetic_cell_01,synthetic/cell_01.csv,OCCUPIED,1,0,0,auto,synthetic test fixture,OK
+synthetic_cell_02,synthetic/cell_02.csv,OCCUPIED,2,1,0,auto,synthetic test fixture,OK
+synthetic_cell_03,synthetic/cell_03.csv,OCCUPIED,3,2,0,auto,synthetic test fixture,OK
+synthetic_cell_04,synthetic/cell_04.csv,OCCUPIED,4,3,0,auto,synthetic test fixture,OK
+synthetic_cell_05,synthetic/cell_05.csv,OCCUPIED,5,0,1,auto,synthetic test fixture,OK
+synthetic_cell_06,synthetic/cell_06.csv,OCCUPIED,6,1,1,auto,synthetic test fixture,OK
+synthetic_cell_07,synthetic/cell_07.csv,OCCUPIED,7,2,1,auto,synthetic test fixture,OK
+synthetic_cell_08,synthetic/cell_08.csv,OCCUPIED,8,3,1,auto,synthetic test fixture,OK
+synthetic_cell_09,synthetic/cell_09.csv,OCCUPIED,9,0,2,auto,synthetic test fixture,OK
+synthetic_cell_10,synthetic/cell_10.csv,OCCUPIED,10,1,2,auto,synthetic test fixture,OK
+synthetic_cell_11,synthetic/cell_11.csv,OCCUPIED,11,2,2,auto,synthetic test fixture,OK
+synthetic_cell_12,synthetic/cell_12.csv,OCCUPIED,12,3,2,auto,synthetic test fixture,OK
+synthetic_cell_13,synthetic/cell_13.csv,OCCUPIED,13,0,3,auto,synthetic test fixture,OK
+synthetic_cell_14,synthetic/cell_14.csv,OCCUPIED,14,1,3,auto,synthetic test fixture,OK
+synthetic_cell_15,synthetic/cell_15.csv,OCCUPIED,15,2,3,auto,synthetic test fixture,OK
+synthetic_cell_16,synthetic/cell_16.csv,OCCUPIED,16,3,3,auto,synthetic test fixture,OK

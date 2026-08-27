@@ -1,0 +1,70 @@
+menu "RTI ESP32 Node Configuration"
+
+    config RTI_NODE_ID
+        int "RTI node ID"
+        range 1 255
+        default 1
+        help
+            Unique node ID used in UDP logger records.
+
+    config RTI_WIFI_SSID
+        string "Wi-Fi SSID"
+        default "YOUR_WIFI_SSID"
+        help
+            Wi-Fi network used for UDP forwarding to the host logger.
+
+    config RTI_WIFI_PASSWORD
+        string "Wi-Fi password"
+        default ""
+        help
+            Wi-Fi password used for UDP forwarding to the host logger. Keep local
+            credentials in an ignored sdkconfig, not in source control.
+
+    config RTI_UDP_TARGET_IP
+        string "UDP logger target IP"
+        default "192.0.2.100"
+        help
+            Laptop or host IP address running the Python UDP logger.
+
+    config RTI_UDP_TARGET_PORT
+        int "UDP logger target port"
+        range 1 65535
+        default 5555
+        help
+            UDP port used by the Python logger.
+
+    config RTI_UDP_SEND_INTERVAL_MS
+        int "AP RSSI UDP send interval in ms"
+        range 100 60000
+        default 1000
+        help
+            Interval for rx=0 AP RSSI proof-of-life packets.
+
+    config RTI_ENABLE_ESPNOW_RTI
+        bool "Enable ESP-NOW RTI beacon mode"
+        default y
+        help
+            Enable Stage 1B ESP-NOW broadcast beacon sending and receive logging.
+
+    config RTI_NODE_COUNT
+        int "RTI node count"
+        range 2 32
+        default 6
+        help
+            Number of ESP32 nodes in the TDMA ESP-NOW beacon schedule.
+
+    config RTI_ESPNOW_SLOT_MS
+        int "ESP-NOW TDMA slot duration in ms"
+        range 50 5000
+        default 300
+        help
+            Duration of each node's ESP-NOW broadcast slot.
+
+    config RTI_ESPNOW_CYCLE_GUARD_MS
+        int "ESP-NOW TDMA slot guard in ms"
+        range 0 1000
+        default 20
+        help
+            Delay inside each TDMA slot before sending the ESP-NOW beacon.
+
+endmenu

@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "generated_from_original_project": true,
+  "source_file": "data/tuning/cell16_rti_tuning_fixed/tuning_summary.json",
+  "source_sha256": "5da5235c7eecdadbd265cc8123930550e94e9667eab226a0c76e29de3f09725a",
+  "scope": "RTI tuning case study - physical Cell 16 only",
+  "ground_truth_cell": 16,
+  "ground_truth_row": 3,
+  "ground_truth_col": 3,
+  "candidate_count": 384,
+  "window_seconds": 2.0,
+  "min_active_links": 20,
+  "basic": {
+    "config": {
+      "delta_mode": "absolute",
+      "zscore_epsilon": 1.0,
+      "smoothing_alpha": 0.0,
+      "link_weighting": "none",
+      "link_weight_epsilon": 1.0,
+      "weight_model": "binary",
+      "ellipse_lambda": 0.3
+    },
+    "metrics": {
+      "valid_frame_count": 62,
+      "low_confidence_count": 1,
+      "exact_cell_accuracy": 19.35483870967742,
+      "close_cell_accuracy": 64.51612903225806,
+      "mean_manhattan_distance_to_ground_truth": 1.467741935483871,
+      "peak_cell_switch_count": 38,
+      "average_temporal_heatmap_difference": 0.16434825601876768,
+      "average_active_measurements": 29.317460317460316,
+      "average_packet_count": 44.55555555555556
+    }
+  },
+  "best_tuned": {
+    "config": {
+      "delta_mode": "absolute",
+      "zscore_epsilon": 1.0,
+      "smoothing_alpha": 0.6,
+      "link_weighting": "baseline_std",
+      "link_weight_epsilon": 0.5,
+      "weight_model": "binary",
+      "ellipse_lambda": 0.5
+    },
+    "metrics": {
+      "valid_frame_count": 62,
+      "low_confidence_count": 1,
+      "exact_cell_accuracy": 77.41935483870968,
+      "close_cell_accuracy": 77.41935483870968,
+      "mean_manhattan_distance_to_ground_truth": 0.6774193548387096,
+      "peak_cell_switch_count": 16,
+      "average_temporal_heatmap_difference": 0.0411928884400674,
+      "average_active_measurements": 29.317460317460316,
+      "average_packet_count": 44.55555555555556
+    }
+  }
+}
